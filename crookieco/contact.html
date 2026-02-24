@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — CrookieCo.</title>
+  <meta name="description" content="Get in touch with CrookieCo. — visit us in San Fernando, Pampanga or send us a message online." />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body data-page="contact">
+
+  <nav class="navbar scrolled" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <img src="assets/images/hero/logo.png" alt="CrookieCo. Logo" />
+        <span class="nav-logo-text">Crookie<span>Co.</span></span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="cart.html" class="cart-btn" aria-label="Cart">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <span class="cart-badge" id="cart-badge">0</span>
+        </a>
+        <button class="burger-btn" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="mobile-menu">
+    <a href="index.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="about.html">About</a>
+    <a href="contact.html" class="active">Contact</a>
+    <a href="cart.html">🛒 Cart</a>
+  </div>
+
+  <main>
+
+    <div class="page-header">
+      <div class="container page-header-content">
+        <span class="section-label" style="background:rgba(198,124,78,0.25)">Let's Talk</span>
+        <h1>Get In Touch</h1>
+        <p>We'd love to hear from you! Send us a message, visit our bakery, or find us on social media.</p>
+      </div>
+    </div>
+
+    <section class="contact-page">
+      <div class="container">
+        <div class="contact-layout">
+
+          <!-- Contact Form -->
+          <div class="contact-form-container reveal-left">
+            <span class="section-label">Send a Message</span>
+            <h2 style="margin-bottom:0.5rem;font-size:1.6rem">Have Questions?</h2>
+            <p style="margin-bottom:2rem;font-size:0.9rem">Fill out the form below and we'll get back to you within 24 hours.</p>
+
+            <form class="contact-form" novalidate>
+              <div class="form-group">
+                <label class="form-label" for="contact-name">Full Name *</label>
+                <input
+                  type="text"
+                  id="contact-name"
+                  class="form-control"
+                  placeholder="Your name"
+                  autocomplete="name"
+                />
+                <p class="error-msg" id="name-error"></p>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="contact-email">Email Address *</label>
+                <input
+                  type="email"
+                  id="contact-email"
+                  class="form-control"
+                  placeholder="your@email.com"
+                  autocomplete="email"
+                />
+                <p class="error-msg" id="email-error"></p>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="contact-subject">Subject</label>
+                <input
+                  type="text"
+                  id="contact-subject"
+                  class="form-control"
+                  placeholder="What's this about?"
+                />
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="contact-message">Message *</label>
+                <textarea
+                  id="contact-message"
+                  class="form-control"
+                  placeholder="Tell us how we can help you..."
+                  rows="5"
+                ></textarea>
+                <p class="error-msg" id="message-error"></p>
+              </div>
+
+              <button type="submit" class="btn btn-primary form-submit">
+                <i class="fa-solid fa-paper-plane"></i> Send Message
+              </button>
+            </form>
+
+            <!-- Success Message -->
+            <div class="success-message">
+              <div class="success-icon">🎉</div>
+              <h3>Message Sent!</h3>
+              <p>Thank you for reaching out! We'll get back to you within 24 hours. In the meantime, why not order some Crookies?</p>
+            </div>
+          </div>
+
+          <!-- Contact Info -->
+          <div class="contact-info-container reveal-right">
+
+            <div class="info-card">
+              <h3><i class="fa-solid fa-location-dot" style="color:var(--caramel);margin-right:8px"></i> Find Us</h3>
+              <div class="info-item">
+                <i class="fa-solid fa-map-pin"></i>
+                <p>San Fernando, Pampanga, Philippines</p>
+              </div>
+              <div class="info-item">
+                <i class="fa-solid fa-phone"></i>
+                <p>0917-123-4567</p>
+              </div>
+              <div class="info-item">
+                <i class="fa-solid fa-envelope"></i>
+                <p>info@crookieco.com</p>
+              </div>
+            </div>
+
+            <div class="info-card">
+              <h3><i class="fa-solid fa-clock" style="color:var(--caramel);margin-right:8px"></i> Business Hours</h3>
+              <div class="hours-grid">
+                <span>Monday</span><span>10:00 AM – 7:00 PM</span>
+                <span>Tuesday</span><span>10:00 AM – 7:00 PM</span>
+                <span>Wednesday</span><span>10:00 AM – 7:00 PM</span>
+                <span>Thursday</span><span>10:00 AM – 7:00 PM</span>
+                <span>Friday</span><span>10:00 AM – 7:00 PM</span>
+                <span>Saturday</span><span>10:00 AM – 7:00 PM</span>
+                <span>Sunday</span><span style="color:var(--gray-400)">Closed</span>
+              </div>
+            </div>
+
+            <div class="info-card">
+              <h3><i class="fa-solid fa-share-nodes" style="color:var(--caramel);margin-right:8px"></i> Follow Us</h3>
+              <p style="font-size:0.875rem;color:var(--gray-600);margin-bottom:1rem">
+                Stay updated with our latest flavors, promos, and behind-the-scenes baking moments!
+              </p>
+              <div class="social-links">
+                <a href="facebook.com" aria-label="Facebook" title="Facebook">
+                  <i class="fa-brands fa-facebook-f"></i>
+                </a>
+                <a href="instagram.com" aria-label="Instagram" title="Instagram">
+                  <i class="fa-brands fa-instagram"></i>
+                </a>
+                <a href="tiktok.com" aria-label="TikTok" title="TikTok">
+                  <i class="fa-brands fa-tiktok"></i>
+                </a>
+                <a href="twitter.com" aria-label="Twitter" title="Twitter / X">
+                  <i class="fa-brands fa-x-twitter"></i>
+                </a>
+              </div>
+              <p style="font-size:0.8rem;color:var(--caramel);margin-top:0.75rem;font-weight:600">@CrookieCo.</p>
+            </div>
+
+            <div class="info-card">
+              <h3><i class="fa-solid fa-map" style="color:var(--caramel);margin-right:8px"></i> Map</h3>
+              <div class="map-placeholder">
+                <i class="fa-solid fa-location-dot"></i>
+                <span>📍 San Fernando, Pampanga</span>
+                <span style="font-size:0.75rem">Map coming soon</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+   <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="nav-logo-text" style="font-family:var(--font-serif);font-size:1.4rem;font-weight:700;margin-bottom:1rem">Crookie<span style="color:var(--caramel)">Co.</span></div>
+          <p>Where croissants meet cookies in a beautiful, buttery fusion. Handcrafted daily in San Fernando, Pampanga.</p>
+          <div class="footer-social">
+            <a href="facebook.com" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="instagram.com" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="tiktok.com" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Navigate</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Our Story</h4>
+          <ul>
+            <li><a href="about.html">Brand Story</a></li>
+            <li><a href="about.html">Our Mission</a></li>
+            <li><a href="about.html">Meet the Team</a></li>
+          </ul>
+        </div>
+        <div class="footer-col footer-info">
+          <h4>Find Us</h4>
+          <p><i class="fa-solid fa-location-dot"></i> San Fernando, Pampanga</p>
+          <p><i class="fa-solid fa-phone"></i> 0917-123-4567</p>
+          <p><i class="fa-solid fa-clock"></i> Mon–Sat &nbsp;|&nbsp; 10AM – 7PM</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 CrookieCo. All rights reserved.</p>
+        <p>Made with 🍪 in San Fernando, Pampanga</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="scroll-top" aria-label="Scroll to top">
+    <i class="fa-solid fa-chevron-up"></i>
+  </button>
+
+  <script src="assets/js/script.js"></script>
+</body>
+</html>

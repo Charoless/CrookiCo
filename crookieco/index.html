@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CrookieCo. — Where Croissants Meet Cookies</title>
+  <meta name="description" content="CrookieCo. crafts the finest Crookies in San Fernando, Pampanga — where buttery croissants meet your favorite cookies." />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body data-page="home">
+
+  <!-- ── Navbar ──────────────────────────────────────────── -->
+  <nav class="navbar transparent" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <img src="assets/images/hero/logo.png" alt="CrookieCo. Logo" />
+        <span class="nav-logo-text">Crookie<span>Co.</span></span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="cart.html" class="cart-btn" aria-label="Cart">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <span class="cart-badge" id="cart-badge">0</span>
+        </a>
+        <button class="burger-btn" aria-label="Menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ── Mobile Menu ─────────────────────────────────────── -->
+  <div class="mobile-menu">
+    <a href="index.html" class="active">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="cart.html">🛒 Cart</a>
+  </div>
+
+  <main>
+
+    <!-- ── Hero ──────────────────────────────────────────── -->
+    <section class="hero">
+      <div class="hero-inner">
+        <div class="hero-content">
+          <p class="hero-eyebrow">Freshly Baked Daily</p>
+          <h1>Where Croissants<br><em>Meet Cookies</em></h1>
+          <p class="hero-subtitle" style="text-align: justify;">
+            CrookieCo. handcrafts the world's most beloved hybrid pastry — the Crookie. Made fresh every morning with premium ingredients, impossible to eat just one.
+          </p>
+          <div class="hero-cta">
+            <a href="menu.html" class="btn btn-primary">
+              <i class="fa-solid fa-bag-shopping"></i> Shop Now
+            </a>
+            <a href="contact.html" class="btn btn-outline-white">
+              <i class="fa-solid fa-phone"></i> Contact Us
+            </a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-image-wrap">
+            <div class="hero-circle"></div>
+            <div class="hero-img-main">
+              <img src="assets/images/hero/hero.jpg" alt="Hero Image">
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-scroll">
+        <div class="hero-scroll-line"></div>
+        <span>Scroll</span>
+      </div>
+    </section>
+
+    <!-- ── Featured Crookies ──────────────────────────────── -->
+    <section class="featured section-pad" id="featured">
+      <div class="container">
+        <div class="text-center">
+          <span class="section-label reveal">Our Signatures</span>
+          <h2 class="section-title reveal delay-1">Featured Crookies</h2>
+          <p class="section-subtitle reveal delay-2">
+            Each Crookie is a labor of love — buttery croissant dough wrapped around your favorite cookie flavors. Pick a tile to explore.
+          </p>
+        </div>
+        <div class="featured-grid" id="featured-grid">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Why Choose Us ─────────────────────────────────── -->
+    <section class="why-us section-pad">
+      <div class="container">
+        <div class="text-center">
+          <span class="section-label reveal">Our Promise</span>
+          <h2 class="section-title reveal delay-1">Why CrookieCo.?</h2>
+          <p class="section-subtitle reveal delay-2">
+            We pour our hearts into every Crookie — because you deserve more than just a pastry. You deserve an experience.
+          </p>
+        </div>
+        <div class="why-grid">
+          <div class="why-card reveal delay-1">
+            <div class="why-icon">🌾</div>
+            <h3>Premium Ingredients</h3>
+            <p>We source only the finest flour, imported butter, and locally-grown fresh ingredients. No shortcuts, ever.</p>
+          </div>
+          <div class="why-card reveal delay-2">
+            <div class="why-icon">🤲</div>
+            <h3>Handcrafted Daily</h3>
+            <p>Every single Crookie is made by hand, from scratch, each morning. Never frozen. Always fresh.</p>
+          </div>
+          <div class="why-card reveal delay-3">
+            <div class="why-icon">❤️</div>
+            <h3>Made With Love</h3>
+            <p>Baking is our passion, not just our business. We genuinely care about every bite you take.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Testimonials ───────────────────────────────────── -->
+    <section class="testimonials section-pad">
+      <div class="container text-center">
+        <span class="section-label reveal">Happy Customers</span>
+        <h2 class="section-title reveal delay-1">They're Obsessed</h2>
+        <p class="section-subtitle reveal delay-2">Don't take our word for it — here's what our lovely customers say.</p>
+      </div>
+      <div style="overflow:hidden; margin-top:2rem">
+        <div class="testi-track" id="testi-track">
+          <div class="testi-card">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-text">"I literally drove 40 minutes just for the Matcha Crookie. Zero regrets. It's become a weekly ritual now."</p>
+            <div class="testi-author">
+              <div class="testi-avatar">A</div>
+              <div class="testi-author-info"><strong>Andrea S.</strong><span>San Fernando, Pampanga</span></div>
+            </div>
+          </div>
+          <div class="testi-card">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-text">"The Red Velvet Crookie is pure art. Crispy outside, gooey inside — and the cream cheese touch is genius!"</p>
+            <div class="testi-author">
+              <div class="testi-avatar">M</div>
+              <div class="testi-author-info"><strong>Miguel R.</strong><span>Angeles City</span></div>
+            </div>
+          </div>
+          <div class="testi-card">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-text">"Ordered the box of 6 for my team. They disappeared in under 5 minutes. Everyone was begging me to order again."</p>
+            <div class="testi-author">
+              <div class="testi-avatar">J</div>
+              <div class="testi-author-info"><strong>Jana L.</strong><span>Clark, Pampanga</span></div>
+            </div>
+          </div>
+          <div class="testi-card">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-text">"The Ube Crookie is a love letter to Filipino flavors. Beautiful purple, amazing taste, flaky perfection."</p>
+            <div class="testi-author">
+              <div class="testi-avatar">K</div>
+              <div class="testi-author-info"><strong>Karen T.</strong><span>Mabalacat</span></div>
+            </div>
+          </div>
+          <div class="testi-card">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-text">"I've tried crookies from all over and CrookieCo. is on a completely different level. The quality is unmatched."</p>
+            <div class="testi-author">
+              <div class="testi-avatar">R</div>
+              <div class="testi-author-info"><strong>Rico V.</strong><span>Manila</span></div>
+            </div>
+          </div>
+          <div class="testi-card">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-text">"The chocolate croissant paired with their iced coffee is my new breakfast obsession. Absolute perfection."</p>
+            <div class="testi-author">
+              <div class="testi-avatar">S</div>
+              <div class="testi-author-info"><strong>Sophia M.</strong><span>Porac, Pampanga</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── CTA Banner ─────────────────────────────────────── -->
+    <section class="cta-banner">
+      <div class="container">
+        <span class="section-label" style="background:rgba(255,255,255,0.2);color:var(--white)" class="reveal">Limited Daily Stock</span>
+        <h2 class="reveal">Don't Miss Today's Batch</h2>
+        <p class="reveal">We bake fresh every morning. Once they're gone, they're gone. Order early to secure yours.</p>
+        <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap" class="reveal">
+          <a href="menu.html" class="btn btn-outline-white">
+            <i class="fa-solid fa-bag-shopping"></i> Order Now
+          </a>
+          <a href="contact.html" class="btn" style="background:rgba(255,255,255,0.15);color:var(--white);border:none">
+            <i class="fa-solid fa-phone"></i> Contact Us
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ── Footer ────────────────────────────────────────────── -->
+   <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="nav-logo-text" style="font-family:var(--font-serif);font-size:1.4rem;font-weight:700;margin-bottom:1rem">Crookie<span style="color:var(--caramel)">Co.</span></div>
+          <p>Where croissants meet cookies in a beautiful, buttery fusion. Handcrafted daily in San Fernando, Pampanga.</p>
+          <div class="footer-social">
+            <a href="facebook.com" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="instagram.com" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="tiktok.com" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Navigate</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Our Story</h4>
+          <ul>
+            <li><a href="about.html">Brand Story</a></li>
+            <li><a href="about.html">Our Mission</a></li>
+            <li><a href="about.html">Meet the Team</a></li>
+          </ul>
+        </div>
+        <div class="footer-col footer-info">
+          <h4>Find Us</h4>
+          <p><i class="fa-solid fa-location-dot"></i> San Fernando, Pampanga</p>
+          <p><i class="fa-solid fa-phone"></i> 0917-123-4567</p>
+          <p><i class="fa-solid fa-clock"></i> Mon–Sat &nbsp;|&nbsp; 10AM – 7PM</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 CrookieCo. All rights reserved.</p>
+        <p>Made with 🍪 in San Fernando, Pampanga</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ── Scroll To Top ──────────────────────────────────────── -->
+  <button class="scroll-top" aria-label="Scroll to top">
+    <i class="fa-solid fa-chevron-up"></i>
+  </button>
+
+  <script src="assets/js/script.js"></script>
+</body>
+</html>

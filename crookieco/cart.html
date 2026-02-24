@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cart — CrookieCo.</title>
+  <meta name="description" content="Your CrookieCo. cart. Review your items and place your order." />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body data-page="cart">
+
+  <nav class="navbar scrolled" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <img src="assets/images/hero/logo.png" alt="CrookieCo. Logo" />
+        <span class="nav-logo-text">Crookie<span>Co.</span></span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="cart.html" class="cart-btn" aria-label="Cart">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <span class="cart-badge" id="cart-badge">0</span>
+        </a>
+        <button class="burger-btn" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="mobile-menu">
+    <a href="index.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="cart.html" class="active">🛒 Cart</a>
+  </div>
+
+  <main>
+
+    <div class="page-header">
+      <div class="container page-header-content">
+        <span class="section-label" style="background:rgba(198,124,78,0.25)">Your Selection</span>
+        <h1>Your Cart</h1>
+        <p>Review your items before confirming your order.</p>
+      </div>
+    </div>
+
+    <section class="cart-page">
+      <div class="container">
+        <div class="cart-layout">
+
+          <!-- Cart Items -->
+          <div class="cart-items-container">
+            <div class="cart-items-header">
+              <h2>Order Items <span style="color:var(--gray-400);font-size:0.9rem;font-weight:400" id="cart-count">(0 items)</span></h2>
+              <button class="clear-cart-btn">
+                <i class="fa-solid fa-trash"></i> Clear All
+              </button>
+            </div>
+
+            <!-- Empty state -->
+            <div class="empty-cart">
+              <div class="empty-cart-icon">🛒</div>
+              <h3>Your cart is empty</h3>
+              <p>Looks like you haven't added anything yet. Let's fix that!</p>
+              <a href="menu.html" class="btn btn-primary">
+                <i class="fa-solid fa-bag-shopping"></i> Browse Products
+              </a>
+            </div>
+
+            <!-- Cart items wrapper -->
+            <div class="cart-items-content" style="display:none">
+              <div class="cart-items-list">
+                <!-- Populated by JS -->
+              </div>
+
+              <!-- Continue Shopping -->
+              <div style="margin-top:1.5rem">
+                <a href="menu.html" style="display:inline-flex;align-items:center;gap:6px;color:var(--caramel);font-weight:600;font-size:0.875rem;transition:gap 0.3s">
+                  <i class="fa-solid fa-arrow-left"></i> Continue Shopping
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Order Summary -->
+          <div class="cart-summary">
+            <h3>Order Summary</h3>
+
+            <!-- Promo Code -->
+            <div class="promo-input">
+              <input type="text" placeholder="Promo code" aria-label="Promo code" />
+              <button type="button">Apply</button>
+            </div>
+
+            <div class="summary-line">
+              <span>Subtotal</span>
+              <span id="cart-subtotal">₱0</span>
+            </div>
+            <div class="summary-line">
+              <span>Tax (12% VAT)</span>
+              <span id="cart-tax">₱0</span>
+            </div>
+            <div class="summary-line">
+              <span>Delivery Fee</span>
+              <span style="color:var(--caramel);font-weight:700">FREE</span>
+            </div>
+
+            <div class="summary-total">
+              <span>Total</span>
+              <span id="cart-total">₱0</span>
+            </div>
+
+            <button class="btn btn-primary checkout-btn">
+              <i class="fa-solid fa-check-circle"></i> Confirm Order
+            </button>
+
+            <div style="margin-top:1.2rem;text-align:center">
+              <p style="font-size:0.75rem;color:var(--gray-400)">
+                <i class="fa-solid fa-shield-halved" style="color:var(--caramel)"></i>
+                Secure checkout &nbsp;|&nbsp; Cash on Delivery
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+   <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="nav-logo-text" style="font-family:var(--font-serif);font-size:1.4rem;font-weight:700;margin-bottom:1rem">Crookie<span style="color:var(--caramel)">Co.</span></div>
+          <p>Where croissants meet cookies in a beautiful, buttery fusion. Handcrafted daily in San Fernando, Pampanga.</p>
+          <div class="footer-social">
+            <a href="facebook.com" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="instagram.com" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="tiktok.com" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Navigate</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Our Story</h4>
+          <ul>
+            <li><a href="about.html">Brand Story</a></li>
+            <li><a href="about.html">Our Mission</a></li>
+            <li><a href="about.html">Meet the Team</a></li>
+          </ul>
+        </div>
+        <div class="footer-col footer-info">
+          <h4>Find Us</h4>
+          <p><i class="fa-solid fa-location-dot"></i> San Fernando, Pampanga</p>
+          <p><i class="fa-solid fa-phone"></i> 0917-123-4567</p>
+          <p><i class="fa-solid fa-clock"></i> Mon–Sat &nbsp;|&nbsp; 10AM – 7PM</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 CrookieCo. All rights reserved.</p>
+        <p>Made with 🍪 in San Fernando, Pampanga</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="scroll-top" aria-label="Scroll to top">
+    <i class="fa-solid fa-chevron-up"></i>
+  </button>
+
+  <script src="assets/js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menu — CrookieCo.</title>
+  <meta name="description" content="Browse CrookieCo.'s full menu of handcrafted Crookies, cookies, croissants, and refreshing drinks." />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body data-page="menu">
+
+  <nav class="navbar scrolled" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <img src="assets/images/hero/logo.png" alt="CrookieCo. Logo" />
+        <span class="nav-logo-text">Crookie<span>Co.</span></span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html" class="active">Menu</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="cart.html" class="cart-btn" aria-label="Cart">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <span class="cart-badge" id="cart-badge">0</span>
+        </a>
+        <button class="burger-btn" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="mobile-menu">
+    <a href="index.html">Home</a>
+    <a href="menu.html" class="active">Menu</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="cart.html">🛒 Cart</a>
+  </div>
+
+  <main>
+
+    <div class="page-header">
+      <div class="container page-header-content">
+        <span class="section-label" style="background:rgba(198,124,78,0.25)">Full Menu</span>
+        <h1>Our Menu</h1>
+        <p>Explore our handcrafted selection — from signature Crookies to pastries and refreshing drinks.</p>
+      </div>
+    </div>
+
+    <section class="menu-page">
+      <div class="container">
+
+        <!-- Category Tabs -->
+        <div class="menu-tabs" role="tablist">
+          <button class="menu-tab active" data-tab="crookies" role="tab" aria-selected="true">🥐 Crookies</button>
+          <button class="menu-tab" data-tab="desserts" role="tab" aria-selected="false">🍪 Desserts</button>
+          <button class="menu-tab" data-tab="drinks" role="tab" aria-selected="false">☕ Drinks</button>
+        </div>
+
+        <!-- Panels -->
+        <div class="menu-panel active" data-category="crookies" role="tabpanel">
+          <!-- Populated by JS -->
+        </div>
+        <div class="menu-panel" data-category="desserts" role="tabpanel">
+          <!-- Populated by JS -->
+        </div>
+        <div class="menu-panel" data-category="drinks" role="tabpanel">
+          <!-- Populated by JS -->
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-banner">
+      <div class="container">
+        <h2>Can't Decide? Try a Box of 6!</h2>
+        <p>Our curated box lets you mix and match your favorite Crookies. Perfect for gifting or sharing (or not).</p>
+        <a href="menu.html" class="btn btn-outline-white">
+          <i class="fa-solid fa-bag-shopping"></i> Order a Box
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+   <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="nav-logo-text" style="font-family:var(--font-serif);font-size:1.4rem;font-weight:700;margin-bottom:1rem">Crookie<span style="color:var(--caramel)">Co.</span></div>
+          <p>Where croissants meet cookies in a beautiful, buttery fusion. Handcrafted daily in San Fernando, Pampanga.</p>
+          <div class="footer-social">
+            <a href="facebook.com" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="instagram.com" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="tiktok.com" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Navigate</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Our Story</h4>
+          <ul>
+            <li><a href="about.html">Brand Story</a></li>
+            <li><a href="about.html">Our Mission</a></li>
+            <li><a href="about.html">Meet the Team</a></li>
+          </ul>
+        </div>
+        <div class="footer-col footer-info">
+          <h4>Find Us</h4>
+          <p><i class="fa-solid fa-location-dot"></i> San Fernando, Pampanga</p>
+          <p><i class="fa-solid fa-phone"></i> 0917-123-4567</p>
+          <p><i class="fa-solid fa-clock"></i> Mon–Sat &nbsp;|&nbsp; 10AM – 7PM</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 CrookieCo. All rights reserved.</p>
+        <p>Made with 🍪 in San Fernando, Pampanga</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="scroll-top" aria-label="Scroll to top">
+    <i class="fa-solid fa-chevron-up"></i>
+  </button>
+
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
